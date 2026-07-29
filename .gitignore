@@ -1,0 +1,39 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE settings
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Environment variables
+.env
+
+# Python logs
+*.log
+
+# Compiled files
+*.so
+
+# Distribution folders
+build/
+dist/
+*.egg-info/
+
+# Dataset (do not upload)
+Mall_Customers.csv
